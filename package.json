@@ -24,6 +24,6 @@
     "html-webpack-plugin": "^2.29.0",
     "copy-webpack-plugin": "^4.6.0",
     "webpack": "^3.3.0",
-    "webpack-dev-server": "^2.9.7"
+    "webpack-dev-server": "^5.2.4"
   }
 }
